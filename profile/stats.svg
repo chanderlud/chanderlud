@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Chander&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 255, Total Commits  (last year) : 1696, Total PRs: 214, Total Issues: 73, Contributed to (last year): 10</desc>
+        <desc id="descId">Total Stars Earned: 255, Total Commits  (last year) : 1706, Total PRs: 216, Total Issues: 74, Contributed to (last year): 10</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 33.10834899464045;
+        stroke-dashoffset: 32.93384369863571;
       }
     }
   
@@ -185,7 +185,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >214</text>
+      >216</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -200,7 +200,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >73</text>
+      >74</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
